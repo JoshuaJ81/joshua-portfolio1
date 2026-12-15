@@ -7975,6 +7975,44 @@ textarea.form-control-lg {
   visibility: hidden !important;
 }
 
+/* Case Study Header */
+
+.case-study-header {
+    background-color: #212529;
+    width: 100%;
+    padding: 50px 0;
+    text-align: center;
+    
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+.case-study-header h3,
+.case-study-header h6 {
+    color: #ffffff;
+}
+
+.case-study-header .header-nav {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 0;
+    
+}
+
+.case-study-header .header-nav a {
+    text-decoration: none;
+}
+
+.project-results {
+    
+    width: 100%;
+    padding: 50px 0;
+    text-align: center;
+    
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
 @media (min-width: 576px) {
   .float-sm-start {
     float: left !important;
@@ -11303,12 +11341,38 @@ p {
 
 .page-section {
   padding: 6rem 0;
+  
 }
 .page-section h2.section-heading, .page-section .section-heading.h2 {
   font-size: 2.5rem;
   margin-top: 0;
   margin-bottom: 1rem;
+  
 }
+
+.section-center {
+  text-align: center;
+  font-style: normal;
+  color: #000000;
+}
+
+.section-center p {
+  text-align: center;
+  font-style: normal;
+  color: #000000;
+}
+
+.case-study-list {
+    list-style-type: disc;
+    text-align: left;
+    padding-left: 25px;
+}
+
+.case-study-list li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
 .page-section h3.section-subheading, .page-section .section-subheading.h3 {
   font-size: 1rem;
   font-weight: 400;
@@ -11351,6 +11415,11 @@ p {
   text-transform: uppercase;
   font-weight: 700;
 }
+
+
+
+  
+
 #mainNav .navbar-brand {
   color: #ffc800;
   font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -11636,22 +11705,24 @@ header.masthead .masthead-heading {
   color:#0baccc;
 }
 
-.minwidth p{
-  margin-left: 10rem;
-  margin-right: 10rem;
-  text-align:left;
-  font-style: normal;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+.minwidth p,
+.minwidth .case-study-list {
+    margin-left: 10rem;
+    margin-right: 10rem;
+    text-align: left;
+    font-style: normal;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 @media (max-width: 90em) {
 
-  .minwidth p{
-      margin-left: 0.78rem;
-      margin-right: 0.78rem;
-      
-  }
-}   
+    .minwidth p,
+    .minwidth .case-study-list {
+        margin-left: 0.78rem;
+        margin-right: 0.78rem;
+    }
+
+}
 
   
 
