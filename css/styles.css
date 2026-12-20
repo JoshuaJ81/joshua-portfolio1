@@ -11984,3 +11984,10 @@ div.sop-mobile {
     display: block;
     margin: 30px auto 40px;
 }
+
+/* Mobile Section Spacing */
+@media (max-width: 767.98px) {
+    .page-section {
+        padding: 2rem 0;
+    }
+}
