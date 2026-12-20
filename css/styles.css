@@ -11976,3 +11976,11 @@ div.sop-mobile {
     letter-spacing: 1px;
     color: #000000 !important;
 }
+
+.case-study-graphic {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 30px auto 40px;
+}
